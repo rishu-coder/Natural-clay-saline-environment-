@@ -1,0 +1,538 @@
+BLOCK 03 OF 25 — DOCUMENT 1, PDF PAGES 201–300
+
+STATUS: Retrieved text/caption review completed for this block; original image, equation and graph verification outstanding. This is not full visual verification or an independently digitised dataset.
+Source: 1.pdf, enterprise reference turn8search4, retrieved lines3598–4421. Only pages201–300 are included. Pages301 onward appeared in retrieval but are not extracted into this block. No image tokens are reproduced because associated base64 data were not supplied. No external facts added.
+Stable IDs: D1-P016 continues from page200; D1-P023 continues beyond300. Discussion D1-P020 is linked to D1-P021, not an independent experiment. The Griffiths/Joshi papers require dataset-overlap reconciliation.
+
+KEYWORDS: microstructure; pore; clay; soil; suction; permeability; porosity; void ratio; effective stress; fabric; SEM; MIP; BET; N2 adsorption; X-ray CT; OCR; consolidation; secondary compression; pH; flocculation; dispersion; crack; orientation; roundness; inter-aggregate; intra-aggregate; intergroup; inter-assemblage.
+
+ARTICLE INVENTORY
+D1-P016 | pages201–210 | Internal friction angle variation in a kaolin/montmorillonite clay mix and microstructural identification | 10.1680/geot.13.P.081
+D1-P017 | pages211–231 | Microstructural organization of remoulded clays in relation with dilatancy/contractancy phenomena | 10.1007/s11440-019-00876-w
+D1-P018 | pages232–242 | Influence of the Initial Clay Fabric on the Progressive Destructuring Process under One-Dimensional Compression | 10.1061/JENMDT.EMENG-8387
+D1-P019 | pages243–258 | Kaolin/montmorillonite mixtures behaviour on oedometric path and microstructural variations | 10.1080/19648189.2013.822428
+D1-P020 | pages259–265 | Discussion: Change in pore size distribution due to consolidation of clays | 10.1680/geot.1990.40.2.303
+D1-P021 | pages266–274 | Change in pore size distribution due to consolidation of clays | 10.1680/geot.1989.39.1.159
+D1-P022 | pages275–279 | Change in pore size distribution owing to secondary consolidation of clays | DOI not verified in retrieved pages
+D1-P023 | pages280–300 | Clay Fabric Response to Consolidation | DOI not verified in retrieved pages
+
+==============================================================================
+D1-P016: Internal friction angle variation in a kaolin/montmorillonite clay mix and microstructural identification
+Source: 1.pdf pages201–210; turn8search4; 10.1680/geot.13.P.081.
+
+STRUCTURED EVIDENCE RECORD
+CONTINUATION from Block 2 page 200. Hattab, Hammad and Fleureau (2015), Geotechnique 65(1), 1–11.
+Material: kaolin P300 (about 96% kaolin, 2–3% illite, about 1% quartz) and Greek Ca-montmorillonite (97.7%). Laser fine fractions about 84/80%, distinct from mineral purity. Dry mixtures hydrated with distilled water to 1.5LL, preconsolidated in a 100-mm-diameter/300-mm-high double-drained mould to 100 kPa, cored to 35-mm height/35-mm diameter. Drained saturated normally consolidated triaxial tests; B close to 100%; back pressure 300 kPa. Isotropic endpoints 200/600/1000 kPa.
+Microstructure: three approximately 1-cm3 subsamples, one MIP and two orientation-referenced SEM samples. Liquid-nitrogen freezing, frozen fracture, freeze-drying. Extracted pressure 10^4 kPa and temperature 70 degrees C require original-sign verification. AutoPore IV 9500; mercury tension 0.484 N/m; contact angles K 147, M 139, mixtures 141 degrees. Printed maximum pressure 200 kPa conflicts with claimed access to 3-nm radius; retain unresolved. ImageJ particle-orientation percentages, rose diagrams and comparison with isotropic depolarisation line. SEM overlays report 15 kV in illustrated fields; this is not established as every image's setting. Model/coating not specified in retrieved methods.
+Table 4 (p204): K initial n .51, Cc1 .24, Cs .056; M10 .52/.37/.078; M35 .69/.65/Cc2 .64/Cs .092; M65 .76/1.38/1.21/.16; M100 .82/1.81/1.32/.19. Table 1 LL/PL: K 40/20; M10 58/25; M35 82/30; M50 108/33.2; M65 117.9/36.4; M75 128/48; M100 170/60 percent.
+Results: isotropic compression reduces inter-aggregate entry pores, with relatively stable fine pores within tested range. Larger approximately 100-micrometre features are attributed to preparation cracks. Around 35% M, mixture stress–strain/friction response approaches M behaviour. Critical-state slopes K/M10/M35/M65/M100: 1.02/.83/.62/.58/.56 (Figure16 p207). M friction angle about 15 degrees. At late shear, preferential planes consist mainly of flexible M particles, proposed as local slip zones. M35 additional peaks about .5/.7 micrometre are interpreted as easier mercury access along these planes, not direct hydraulic conductivity measurements.
+Limits: threshold is material/programme-specific, not universal. MIP e differs strongly from mechanical e in Table3; preserve both. Prose repeats 200-kPa label for both late-shear peaks, and Figure15 has M55 versus M65 elsewhere. Freeze-drying and unloading precede observations. No BET/N2/CT or direct permeability programme established. No continuous in-situ tracking of crack growth.
+
+INDIVIDUAL PAGE REVIEW
+
+PDF PAGE 201 | D1-P016
+Properties, XRD, laser sizes and SEM descriptions of the two minerals. Atterberg methods and activity discussed. Mineral purity differs from clay-sized fraction.
+Evidence locator: 1.pdf PDF page201; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 202 | D1-P016
+Preparation, saturation and Table1 properties. 1.5LL slurry, preconsolidation 100 kPa, 35×35-mm triaxial specimens. Freeze-drying signs damaged.
+Evidence locator: 1.pdf PDF page202; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 203 | D1-P016
+AutoPore IV9500, contact angles and ImageJ orientation. Table3 mechanical/MIP void ratios and test stresses. Maximum pressure printed 200 kPa is inconsistent with 3-nm access.
+Evidence locator: 1.pdf PDF page203; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 204 | D1-P016
+Table4 compression/swelling indices. Two compression slopes develop at higher M fraction. Equation2 extraction damaged; Figures7–10.
+Evidence locator: 1.pdf PDF page204; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 205 | D1-P016
+Isotropic PSD changes, stable fine family, preparation-crack caveat. Mean-entry trends lose linearity above about35% M; Figure12.
+Evidence locator: 1.pdf PDF page205; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 206 | D1-P016
+Critical-state slopes and about15-degree M friction angle. M35/M65 at600 kPa approach isotropic particle orientation. Figure14 caption repeats panel b.
+Evidence locator: 1.pdf PDF page206; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 207 | D1-P016
+Late-shear face-to-face planes around40 degrees from horizontal, mainly M particles. Additional MIP peaks interpreted as local slip access. Stress label repeated inconsistently.
+Evidence locator: 1.pdf PDF page207; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 208 | D1-P016
+Discussion links mineral flexibility and local planes to friction response. Figure17 contains SEM and orientation descriptions, not independently inspected images.
+Evidence locator: 1.pdf PDF page208; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 209 | D1-P016
+Conclusions, notation and Figures18–20. Mineral identification in planes and M35 PSD evolution; interpretations are author-proposed, not measured permeability.
+Evidence locator: 1.pdf PDF page209; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 210 | D1-P016
+Final notation and references. Study text span ends; linked oedometric study later in this block is distinct but shares material family.
+Evidence locator: 1.pdf PDF page210; turn8search4. Original visual/equation verification pending.
+
+==============================================================================
+D1-P017: Microstructural organization of remoulded clays in relation with dilatancy/contractancy phenomena
+Source: 1.pdf pages211–231; turn8search4; 10.1007/s11440-019-00876-w.
+
+STRUCTURED EVIDENCE RECORD
+Gao et al., Acta Geotechnica (2020)15:223–243; online16 November2019. Saturated remoulded Kaolin K13: LL42%, PL21%, Gs2.63, approximate methylene-blue SSA27 m2/g (not BET). Grain-size results include aggregates. Slurry1.5LL, 1D preconsolidation120 kPa, triaxial75-mm height/50-mm diameter, GDS system.
+Design: normally consolidated and OCR3.3/4 specimens. Overconsolidation via1000-kPa isotropic loading then unloading. Constant radial effective stress path S versus constant-p purely deviatoric path P. Nominal P2 p=300/q=150 kPa; P3 p=300/q=257. Actual Table1 endpoints differ, notably OCR4 S250 P2 reaches p314.5/q192.1. Do not claim exact identical stress endpoints.
+Table1 (p214), e before/after shear: NC_S250_P2 .79/.77; OCR4_S250_P2 .61/.60; NC_P300_P2 .76/.74; OCR3.3_P300_P2 .73/.74; NC_P300_P3 .78/.74; OCR3.3_P300_P3 .72/.75. ISO300 p295.1/e.59; ISO1000 p999.6/e.66 are different specimens with different initial e.
+SEM: core slices40×10×30 mm; subsamples10×30×10 mm; liquid nitrogen, Alpha2-4LSC Martin Christ freeze-dryer, frozen fracture parallel axial loading, gold coating, JEOL JSM6490. More than17 typical fields acquired; ten representative3000× images (about5000 particles) selected for orientation. Photoshop manual skeletons plus ImageJ angles preferred over automatic watershed/ellipse method. Automated selection area>50pixels/aspect ratio>1.5. Pore segmentation repeated thresholds and averaged results; roundness Rs=b/a, unlike inverse aspect ratio in earlier studies.
+CT: wet subsamples5-mm internal diameter/15-mm height, sealed in larger tubes with paraffin to preserve water. XR-Solutions high-resolution3D system, X-Act reconstruction nearly2000 slices, Avizo8.0 Gaussian/median filtering, interactive threshold, removal of small islands, 3D crack surface. Voxel size, voltage/current not specified in retrieved methods; do not invent them. Island cutoff described as volume less than five times voxel size, dimensional wording needs checking.
+Findings: NC specimens contract on both paths. OC constant-p specimens dilate, whereas tested OC constant-radial-stress specimen remains slightly contractive at P2. Five conceptual modes: random depolarisation, oblique lines, tortuous-oblique lines, crossed-oblique lines, crossed-tortuous-oblique lines. Dilative pores are more open/rounder; contractive pores flatter and more horizontally oriented. SEM microcracks5–15 micrometre long/.5–1 micrometre thick. CT mesocrack sections20–35 micrometre thick/.4–.8mm long; spatial tilt about50 degrees, vertical sections46/43 degrees.
+Limits: proposed cross-scale propagation is inferred from separate observations, not time-resolved tracking. No visible NC mesocracks does not prove absence; closed cracks may be unresolved. P3 OC does not reach critical state in e-space despite nominal stress target. Final conclusion says cracks seem unable to propagate, conflicting with earlier propagation interpretation; preserve tension. No MIP/BET/direct permeability performed.
+
+INDIVIDUAL PAGE REVIEW
+
+PDF PAGE 211 | D1-P017
+Abstract and rationale for SEM/CT multiscale study. OCR, path and stress level are primary variables.
+Evidence locator: 1.pdf PDF page211; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 212 | D1-P017
+K13 properties and GDS preparation. Methylene-blue SSA27m2/g; slurry1.5LL, preconsolidation120kPa,75×50mm.
+Evidence locator: 1.pdf PDF page212; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 213 | D1-P017
+Nominal P2/P3 stress targets, NC/OC histories and core-slice sampling. OCR definition1000 divided by unloading stress.
+Evidence locator: 1.pdf PDF page213; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 214 | D1-P017
+Freeze-drying/gold/JEOL6490 methods; Table1 actual endpoints and void ratios. Nominal same-state comparisons not exact.
+Evidence locator: 1.pdf PDF page214; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 215 | D1-P017
+Semi-automatic Photoshop/ImageJ versus automatic watershed/ellipse orientation. Selection area>50pixels and aspect ratio>1.5.
+Evidence locator: 1.pdf PDF page215; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 216 | D1-P017
+Ten3000× fields selected, about5000 particles. Threshold averaging and pore roundness b/a. CT sampling begins.
+Evidence locator: 1.pdf PDF page216; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 217 | D1-P017
+Figures7–9 processing and sampling captions. Original images not inspected; no independent geometry measurement.
+Evidence locator: 1.pdf PDF page217; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 218 | D1-P017
+Wet5×15-mm CT cylinders, paraffin seal, XR-Solutions, X-Act/Avizo8.0. Filtering and segmentation; NC/OC constant-p mechanics.
+Evidence locator: 1.pdf PDF page218; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 219 | D1-P017
+Constant-radial-stress P2 specimens contract; OC contracts less. Constant-p OC dilates. Figure11.
+Evidence locator: 1.pdf PDF page219; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 220 | D1-P017
+P2/P3 comparison: greater NC contraction and OC dilation at higher stress. OC P3 not yet critical in void-ratio space.
+Evidence locator: 1.pdf PDF page220; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 221 | D1-P017
+Plastic volumetric mechanisms and isotropic orientation. Initial1D anisotropy not completely erased at300kPa.
+Evidence locator: 1.pdf PDF page221; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 222 | D1-P017
+1000-kPa isotropic curve closer to depolarisation line. NC preferred orientation about150degrees, equivalent30degrees to horizontal.
+Evidence locator: 1.pdf PDF page222; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 223 | D1-P017
+OC tortuous arrangements versus dense NC face-to-face groups. Peak shape linked to dilation/contractancy, author interpretation.
+Evidence locator: 1.pdf PDF page223; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 224 | D1-P017
+Five conceptual orientation modes defined. OC peak fraction about15% atP2/18% atP3. Modes not universal constitutive laws.
+Evidence locator: 1.pdf PDF page224; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 225 | D1-P017
+Intermediate crossed mode in OCR4 S specimen; history and volumetric mechanisms discussed. Figure17.
+Evidence locator: 1.pdf PDF page225; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 226 | D1-P017
+Table2 mode–specimen mapping and Figure18 conceptual synthesis. Slight ModeV does not mean fully activated dilation.
+Evidence locator: 1.pdf PDF page226; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 227 | D1-P017
+Roundness and pore orientation: dilative pores more open; contractive flatter/horizontal. Figure19/20.
+Evidence locator: 1.pdf PDF page227; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 228 | D1-P017
+SEM microcracks5–15micrometre length/.5–1thickness. CT branches in dilative OC; propagation remains inferred.
+Evidence locator: 1.pdf PDF page228; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 229 | D1-P017
+NC absence of evident mesocracks qualified by resolution/closed-crack possibility. CT dimensions20–35micrometre/.4–.8mm.
+Evidence locator: 1.pdf PDF page229; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 230 | D1-P017
+Conclusions and Figure24 3D crack. About50-degree spatial tilt; no independent visual verification.
+Evidence locator: 1.pdf PDF page230; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 231 | D1-P017
+Final conclusion/references. Wording unable to propagate conflicts with earlier cross-scale interpretation; retain unresolved.
+Evidence locator: 1.pdf PDF page231; turn8search4. Original visual/equation verification pending.
+
+==============================================================================
+D1-P018: Influence of the Initial Clay Fabric on the Progressive Destructuring Process under One-Dimensional Compression
+Source: 1.pdf pages232–242; turn8search4; 10.1061/JENMDT.EMENG-8387.
+
+STRUCTURED EVIDENCE RECORD
+Ma et al., Journal of Engineering Mechanics151(11):04025065(2025). Kaolin supplied by Thermo Fisher: mainly kaolinite with traces muscovite/quartz. LL55%, PL34%, PI21%, Gs2.63; image-derived fraction<2micrometre50–62%. Sedimentation:2.5g/100mL, eleven pH2.4–10.9, HCl/NaOH in distilled water, two months until sediment height stable. Transition inferred near pH3.8, not independently measured surface-charge IEP. Larger preparations50g/2L at pH2.5/11.
+Oedometer50-mm diameter, deionised bath and saturation throughout; endpoints10/20/35/1000kPa with unloading. Initial e back-calculated from final e and measured strain to address remaining-slurry mismatch. SEM is post-mortem after unloading, not continuous in-situ imaging. Slurry held24–48h at room temperature with slight evaporation, claimed saturated before freezing. Liquid nitrogen/frozen fracture/freeze-drying/gold; Zeiss SUPRA40 and Jeol IT200LA. Ilastik1.4.1 supervised two-class segmentation with manual corrections, Avizo2022.2 watershed and removal<2pixels, area-derived equivalent circular pore diameter. No MIP used in this experiment despite introductory references.
+Table2(p237): INI_FLO pH2.5, initial w228%, w at1000kPa38%, final64%, Cc.99/Cs.27; INI_DIS pH11, initial79%, at1000kPa31%, final48%, Cc.47/Cs.17. Initial flocculated SEM PSD modes1.5/.39micrometre; dispersed dominant.28micrometre with bump.88. Fine.07–.08micrometre fraction emerges from35kPa in dispersed state.
+Findings: acidic flocculated card-house/EF fabric more compressible than alkaline FF stacks. Loading collapses large pores and develops stacks, approaching dispersed fabric by1000kPa. PSD of flocculated material remains bimodal to varying degree even where authors describe complete destruction; avoid interpreting convergence as exact identity. SEM area-equivalent diameters are not MIP entry sizes. FIB-SEM is future work, not performed. No BET/N2/CT/direct permeability programme. Different initial water contents and chemistry are part of comparison, not controlled-identical states.
+
+INDIVIDUAL PAGE REVIEW
+
+PDF PAGE 232 | D1-P018
+Title/abstract, DLVO background and publication metadata. pH-induced fabric and compression question.
+Evidence locator: 1.pdf PDF page232; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 233 | D1-P018
+Kaolin properties and eleven-pH sedimentation programme2.5g/100mL,2months. Image-based size fraction distinct from hydrometer.
+Evidence locator: 1.pdf PDF page233; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 234 | D1-P018
+Sediment e equation,50g/2L preparation,50-mm oedometer and back-calculated initial e. Slurry evaporation24–48h before freezing.
+Evidence locator: 1.pdf PDF page234; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 235 | D1-P018
+Post-unloading frozen fractures/gold, Ilastik1.4.1/Avizo2022.2. Inferred transition pH3.8; no direct charge measurement.
+Evidence locator: 1.pdf PDF page235; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 236 | D1-P018
+Compression curves converge; indices defined. Figures5–6 segmentation/pH evidence. Equal e alone is not proof of identical fabric.
+Evidence locator: 1.pdf PDF page236; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 237 | D1-P018
+Table2 w/Cc/Cs and post-mortem SEM observations. Flocculated Cc.99 versus dispersed.47; initial w228/79%.
+Evidence locator: 1.pdf PDF page237; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 238 | D1-P018
+Figure9 eight SEM states at10/20/35/1000kPa. Caption-only visual review; no independent segmentation.
+Evidence locator: 1.pdf PDF page238; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 239 | D1-P018
+Initial image PSD modes1.5/.39 versus.28micrometre. Equivalent circular area diameter, not MIP entrance.
+Evidence locator: 1.pdf PDF page239; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 240 | D1-P018
+PSD shifts and fine.07–.08micrometre emergence; conclusions. Flocculated bimodality persists despite convergence.
+Evidence locator: 1.pdf PDF page240; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 241 | D1-P018
+Final interpretation/data availability/references. FIB-SEM explicitly future work.
+Evidence locator: 1.pdf PDF page241; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 242 | D1-P018
+Final references only; article ends.
+Evidence locator: 1.pdf PDF page242; turn8search4. Original visual/equation verification pending.
+
+==============================================================================
+D1-P019: Kaolin/montmorillonite mixtures behaviour on oedometric path and microstructural variations
+Source: 1.pdf pages243–258; turn8search4; 10.1080/19648189.2013.822428.
+
+STRUCTURED EVIDENCE RECORD
+Hammad, Fleureau and Hattab(2013), European Journal of Environmental and Civil Engineering17(9):826–840. Publisher cover page243 belongs to same article. P300/Greek Ca-M family shared with D1-P016, but oedometric path is distinct. Laser<2micrometre K/M84/80% versus sedimentometry47/40%; measurement-dependent fraction must be retained. LL/PL K40/20, M35 82/30, M65 117.9/36.4, M100170/60. Slurry1.5LL; direct oedometer or100-mm double-drained consolidometer to100kPa then40×16-mm specimen. Target vertical stresses35/200/1000kPa.
+Microstructure: three1-cm3 subsamples, liquid-nitrogen freezing, frozen vertical/horizontal fractures, freeze-drying, vacuum desiccator3weeks. Pressure10^4kPa/temperature70C extracted with potential sign loss. Instrument model/MIP angle/range/SEM beam/coating not specified in these retrieved methods; do not borrow from D1-P016.
+Table3(p251): K Cc1/Cc2/Cs .24/.24/.056; M35 .65/.64/.092; M65 1.38/1.21/.16; M1001.81/1.32/.192. Note near-identical coefficients to isotropic study D1-P016: flag possible shared data/provenance, not independent replication proof. Slope change around500kPa M65/700kPa M100. Access diameter changes K.25→.11micrometre, M35.31→.11, M65.7→.11, M100.85→.22. M100 fine.003micrometre feature invariant within programme; approximately100micrometre features attributed to preparation cracks.
+Findings: about35% M threshold for nonlinear compression, but text says kaolin still dictates orientation in M35 and M dominance clear at65%; preserve nuance rather than one universal cutoff. M flexible network surrounds K; horizontal orientation strengthens under1D loading. Fine invariance applies to tested method/range. No BET/N2/CT/direct permeability.
+
+INDIVIDUAL PAGE REVIEW
+
+PDF PAGE 243 | D1-P019
+Publisher cover, DOI and citation. Administrative page, not extra study.
+Evidence locator: 1.pdf PDF page243; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 244 | D1-P019
+Abstract/introduction,35% threshold and micro/macro rationale.
+Evidence locator: 1.pdf PDF page244; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 245 | D1-P019
+P300/Greek materials and SEM qualitative description. Background sand/clay studies not performed here.
+Evidence locator: 1.pdf PDF page245; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 246 | D1-P019
+Tables1–2 laser versus sedimentometry and mixture properties. Method-dependent fine fractions retained.
+Evidence locator: 1.pdf PDF page246; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 247 | D1-P019
+Casagrande/fall-cone methods,17-mm LL and1.7-mm PL penetration criteria. Equation labels include typo.
+Evidence locator: 1.pdf PDF page247; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 248 | D1-P019
+Slurry/oedometer preparation and micro-sampling.40×16mm,35/200/1000kPa,3weeks desiccator; drying signs unresolved.
+Evidence locator: 1.pdf PDF page248; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 249 | D1-P019
+Atterberg weighted-mixture relations and Figures5–6. Slight systematic fall-cone PL overestimate.
+Evidence locator: 1.pdf PDF page249; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 250 | D1-P019
+Figure7 kaolin compression/MIP/vertical-horizontal SEM. Original plots/images unverified.
+Evidence locator: 1.pdf PDF page250; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 251 | D1-P019
+Table3 coefficients and Figures8–9 M35/M65. Similar coefficients to D1-P016 require provenance caution.
+Evidence locator: 1.pdf PDF page251; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 252 | D1-P019
+K Cc.241/Cs.056; access diameter.25→.11micrometre. Horizontal orientation from200kPa.
+Evidence locator: 1.pdf PDF page252; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 253 | D1-P019
+Nonlinear slopes with increasing M; Figure12 PSD at three stresses. No curve digitisation.
+Evidence locator: 1.pdf PDF page253; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 254 | D1-P019
+Slope changes500/700kPa M65/M100; diameter ranges and preparation-crack caveat; fine.003micrometre mode.
+Evidence locator: 1.pdf PDF page254; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 255 | D1-P019
+M particles surround K from35%; M65 network clearer. Figure14.
+Evidence locator: 1.pdf PDF page255; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 256 | D1-P019
+M35 orientation still K-influenced; M65 closer to pure M. Stronger anisotropy at high loading.
+Evidence locator: 1.pdf PDF page256; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 257 | D1-P019
+Conclusions and symbols; inter-aggregate volume loss and fine-mode invariance within tested programme.
+Evidence locator: 1.pdf PDF page257; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 258 | D1-P019
+Final references; article ends.
+Evidence locator: 1.pdf PDF page258; turn8search4. Original visual/equation verification pending.
+
+==============================================================================
+D1-P020: Discussion: Change in pore size distribution due to consolidation of clays
+Source: 1.pdf pages259–265; turn8search4; 10.1680/geot.1990.40.2.303.
+
+STRUCTURED EVIDENCE RECORD
+Geotechnique40(2):303–309(1990), discussion/reply linked to D1-P021. Nagaraj/Vatsala/Srinivasa Murthy argue MIP cannot diagnose small cluster changes, because small-volume changes may be below detection and entry sizes differ from bodies. Delage compares PSD slopes with Cc and discusses rebound-induced fissures. Authors agree on rebound and cluster-detection limitations but reject evidence that swelling porosity must be entrapped. Retain this explicit disagreement.
+Table2(p262) water-filled/intruded volumes ml/g .29/.31,.45/.52,.65/.70,1.00/1.04. These support approximate volume correspondence, not exact absence of all inaccessible pores. Canadian Cc/Cp table reuses earlier data already discussed in D1-P002; do not count independent experiments. Discussion proposes several pore levels and rigid-stack/deformable-aggregate alternatives; not direct new pore imaging.
+Major methodological point: unloaded/rebounded MIP specimens represent irreversible residual changes, not exact under-load fabric. Authors call for preservation under stress. No new BET/CT/permeability experiment. OCR corruption in angstrom/micrometre values and formulas prevents safe numerical reuse without original checks.
+
+INDIVIDUAL PAGE REVIEW
+
+PDF PAGE 259 | D1-P020
+Discussion begins; DDL/cluster interpretation and generalised compression relation. Damaged angstrom values.
+Evidence locator: 1.pdf PDF page259; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 260 | D1-P020
+Three conceptual pore levels and water-film argument. Conceptual model, not new measured taxonomy.
+Evidence locator: 1.pdf PDF page260; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 261 | D1-P020
+Entry/body distinction, small-volume sensitivity and rebound criticism. Proposed no-water-inflow recovery.
+Evidence locator: 1.pdf PDF page261; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 262 | D1-P020
+Delage comments; water/intrusion volume table and reused Canadian Cc/Cp. Extracted minimum-radius unit suspect.
+Evidence locator: 1.pdf PDF page262; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 263 | D1-P020
+Kaolinite rigid-stack hypothesis and mineralogy interpretation; SEM confirmation requested.
+Evidence locator: 1.pdf PDF page263; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 264 | D1-P020
+Authors reply: agree MIP cluster limitation/rebound issue, dispute entrapped-swelling interpretation. Differential plot discussion.
+Evidence locator: 1.pdf PDF page264; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 265 | D1-P020
+Final reply/references; under-load preservation remains unresolved. Link to parent D1-P021.
+Evidence locator: 1.pdf PDF page265; turn8search4. Original visual/equation verification pending.
+
+==============================================================================
+D1-P021: Change in pore size distribution due to consolidation of clays
+Source: 1.pdf pages266–274; turn8search4; 10.1680/geot.1989.39.1.159.
+
+STRUCTURED EVIDENCE RECORD
+Griffiths/Joshi(1989), Geotechnique39(1):159–167. Four reconstituted soils LL29.3/45.1/65/100%, PL17.6/28/29.4/30.4. Table1 Gs soil1 printed2.60, whereas later D1-P023 table2.74; retain discrepancy. Slurry slightly above LL; four max stresses30/120/450/1500kPa per soil, approximate increment ratio.5,24h stages, unloading twice loading rate.16 consolidated plus4 LL reference specimens; one soil3 specimen excluded due jammed porous stone.
+Freon freezing/frozen fracture/vacuum sublimation16h. Quantachrome Autoscan60 plus filling apparatus, up to400MPa/minimum radius2nm, two intrusions. Tension.484N/m; angles M139, other clays147, quartz130degrees, approximate mineral-weighted angles for mixtures. Equivalent cylindrical entrance radius and ink-bottle bias explicit. No new SEM programme documented here; SEM evidence in background belongs to other studies.
+Findings: largest pores lose volume/shift smaller, soil1 radii>.8micrometre decrease while.1–.8 gain and<.1 remain nearly constant. Free second-intrusion total approximately invariant, entrapped volume correlates with maximum stress. Correlations first total r−.86, free−.20, entrapped−.90; free normalised mean103.2/SD18.9 reported. Authors infer deformable aggregates/no evidence cluster formation; discussion D1-P020 qualifies detectability and rebound. No direct permeability/BET/N2/CT; N2 cited as earlier validation, not performed.
+
+INDIVIDUAL PAGE REVIEW
+
+PDF PAGE 266 | D1-P021
+Technical note title/rationale and Washburn model/contact angles. Freeze-drying versus oven artefacts discussed.
+Evidence locator: 1.pdf PDF page266; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 267 | D1-P021
+Table1 properties and free/entrapped definition. Two-intrusion mapping is proposed, not exact universal topology.
+Evidence locator: 1.pdf PDF page267; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 268 | D1-P021
+Background MIP stability evidence includes earlier N2/SEM studies, not new tests here.
+Evidence locator: 1.pdf PDF page268; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 269 | D1-P021
+Actual preparation/loading and Autoscan60 range400MPa/2nm.16 consolidated+4reference samples.
+Evidence locator: 1.pdf PDF page269; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 270 | D1-P021
+Jammed soil3 specimen excluded; reverse cumulative plotting and error-bar importance. Large-pore loss/fine invariance.
+Evidence locator: 1.pdf PDF page270; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 271 | D1-P021
+Mid-range pore increase, free/entrapped trends and correlations. Damaged regression symbols not reconstructed.
+Evidence locator: 1.pdf PDF page271; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 272 | D1-P021
+Entrapped correlation r−.90; conclusions infer no cluster evidence, later challenged in discussion.
+Evidence locator: 1.pdf PDF page272; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 273 | D1-P021
+Figures7–8 normalised PSD and intrusion-volume correlations. Caption/text review only.
+Evidence locator: 1.pdf PDF page273; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 274 | D1-P021
+Conclusions/references; primary article ends.
+Evidence locator: 1.pdf PDF page274; turn8search4. Original visual/equation verification pending.
+
+==============================================================================
+D1-P022: Change in pore size distribution owing to secondary consolidation of clays
+Source: 1.pdf pages275–279; turn8search4; DOI not verified in retrieved pages.
+
+STRUCTURED EVIDENCE RECORD
+Griffiths/Joshi, Canadian Geotechnical Journal28:20–24(1991). Three soils share numbering/materials with consolidation programme. Soil1 quartz85/illite7/chlorite5/M3%; soil2 kaolinite100%; soil3 quartz50/K34/illite9/M7. LL29/45/65, PL18/27/29%. Five specimens each, radius3.2cm/height2.5cm, initial water slightly aboveLL. Max120kPa held1–28days; increment ratio about1,24h stages; unload twice loading rate. Freon/freeze-fracture/16h vacuum, Autoscan60 radius2nm–80micrometre, two intrusions.
+Table2(p276): Cc/Csecondary/ratio percent soil1 .168/.00278/1.7; soil2 .161/.00551/3.4; soil3 .481/.00969/2.0. End-primary Casagrande log-time checked with Taylor. SEC normalises e decrease by final e; all SEC<10%. First-intrusion error bars5/3/2% for soils1/2/3.
+Findings: secondary compression affects total/entrapped and sometimes free porosity, mainly100–1000nm range. Soil1 free volume may increase as entrapped converts; soil2 free decreases; soil3 nearly unchanged. Thus secondary deformation is not solely fine intra-aggregate deformation. Regression printed .723−.176SEC with r−.71 needs original-axis/scaling verification before use, not silently rescaled. No new SEM/BET/CT/permeability. Rebound/preparation limits remain.
+
+INDIVIDUAL PAGE REVIEW
+
+PDF PAGE 275 | D1-P022
+Abstract and competing secondary-consolidation mechanisms. MIP intended to test pore-range predictions.
+Evidence locator: 1.pdf PDF page275; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 276 | D1-P022
+Materials/Table1,15 specimens120kPa1–28days, methods and Table2 Cc/Csecondary. Free/entrapped mapping qualified as simplistic.
+Evidence locator: 1.pdf PDF page276; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 277 | D1-P022
+SEC definition,5/3/2% errors, total/free/entrapped trends and printed regression. Scaling requires verification.
+Evidence locator: 1.pdf PDF page277; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 278 | D1-P022
+Peak height/radius trends differ by soil; SEC<10%. Free-porosity changes not universal.
+Evidence locator: 1.pdf PDF page278; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 279 | D1-P022
+Conclusions:100–1000nm deformation inconsistent with solely micropore mechanism; references.
+Evidence locator: 1.pdf PDF page279; turn8search4. Original visual/equation verification pending.
+
+==============================================================================
+D1-P023: Clay Fabric Response to Consolidation
+Source: 1.pdf pages280–300; turn8search4; DOI not verified in retrieved pages.
+
+STRUCTURED EVIDENCE RECORD
+Griffiths/Joshi, Applied Clay Science5:37–66(1990). OPEN: article continues beyond page300. Expanded study closely linked to D1-P021, with same four soil types/stress endpoints; do not count as independent dataset without reconciliation.
+Soil1 Calgary excavation silty clay; soil2 Champion kaolin; soil3 OM04 ball clay; soil4 K/bentonite nominal3:1 mass, TableI mineral fractions78/22. TableI Gs soil1 2.74 versus technical note2.60. LL/PL/PI/Gs:1 29.3/17.6/11.7/2.74;2 45.1/27/18.1/2.59;3 65/29.4/35.6/2.60;4 100/30.4/69.6/2.60.
+Preparation: distilled water slightly aboveLL,10min mixing,2days fog-room storage then remix. Fixed greased rings radius3.17cm/height2.52cm, Terraload pneumatic piston/digital manometer, dial/LVDT. Increment ratio.5,24h; max30/120/450/1500kPa. Rebound stages generally quarter previous stress to about10kPa. Quarter subsample wrapped,10×5×5-mm sticks, freon freeze/fracture to5-mm cubes, liquid nitrogen,16h vacuum/desiccator.
+Autoscan60/filling apparatus,400MPa/2nm radius, specimen.6–1.5g; ambient overnight between two intrusions. Mineral-specific angles139/147/130degrees. Printed tension unit4.84dynes/mm2 suspect; no silent conversion. Cambridge150 SEM, epoxy stub, peel method, gold sputter,5000/20000×,94 photographs of20samples. View direction not constant across photographs; qualitative orientation comparisons limited.
+Interpretation within pages280–300: free/entrapped is not exactly intra-/inter-aggregate. Intra-elemental, intergroup, intra-/inter-assemblage pore classes overlap intrusion categories. Soil1 mainly entrapped100–1000nm loss; soil2 strong130nm and weak1300nm peaks; soil3 initial80/300/900nm peaks; soil4 free90nm/entrapped1500nm. Free fine peak can increase, decrease or remain stable depending soil. SEM descriptions link connector loss and aggregate rearrangement to larger-pore reduction, but conclusions/correlations beyond300 not extracted here. No BET/N2/direct permeability/CT programme established in these pages.
+
+INDIVIDUAL PAGE REVIEW
+
+PDF PAGE 280 | D1-P023
+Title/abstract and rationale; five samples per soil including LL references. Article remains open beyond block.
+Evidence locator: 1.pdf PDF page280; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 281 | D1-P023
+MIP versus SEM rationale, cylindrical entrance model and printed surface-tension unit needing verification.
+Evidence locator: 1.pdf PDF page281; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 282 | D1-P023
+Angles/ink-bottle physics; intergroup porosity may be free or entrapped. Avoid binary aggregate mapping.
+Evidence locator: 1.pdf PDF page282; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 283 | D1-P023
+Figure1 multilevel pore classes and experimental objective. Terminology follows Collins/McGown.
+Evidence locator: 1.pdf PDF page283; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 284 | D1-P023
+Materials, index/mineral tests, slurry mixing/fog room and ring/loading apparatus.
+Evidence locator: 1.pdf PDF page284; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 285 | D1-P023
+TableI Gs/mineralogy and hydrometer sizes. Soil1 Gs2.74 differs from technical note2.60.
+Evidence locator: 1.pdf PDF page285; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 286 | D1-P023
+Loading/rebound, quarter sampling, freon/nitrogen/16h vacuum and Autoscan60 methods.
+Evidence locator: 1.pdf PDF page286; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 287 | D1-P023
+Two intrusions separated overnight; Cambridge150 SEM/gold/peel,94photos. Plot unit printed millimeters suspect.
+Evidence locator: 1.pdf PDF page287; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 288 | D1-P023
+Compression curves and soil1 cumulative PSD. Small2–100nm range nearly unchanged; stress effect100–1000nm.
+Evidence locator: 1.pdf PDF page288; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 289 | D1-P023
+Soil1 entrapped100–1000nm and soil2 bend around150nm. Figure5.
+Evidence locator: 1.pdf PDF page289; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 290 | D1-P023
+Soil2 free curves similar, larger250–2500nm affected. Figure6.
+Evidence locator: 1.pdf PDF page290; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 291 | D1-P023
+Soil3 cumulative curves, near-equal free/entrapped total; larger-pore loss. Figure7.
+Evidence locator: 1.pdf PDF page291; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 292 | D1-P023
+Soil3 minor free-volume decrease; soil4 cumulative ranges and Figure8.
+Evidence locator: 1.pdf PDF page292; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 293 | D1-P023
+Soil4 entrapped starts250–350nm and shifts with stress. Figure9 differential soil1.
+Evidence locator: 1.pdf PDF page293; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 294 | D1-P023
+Differential method and collapse versus gradual shift. Soil2 peaks130/1300nm; soil3 trimodal80/300/900nm.
+Evidence locator: 1.pdf PDF page294; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 295 | D1-P023
+Soil3 larger peaks decrease/fine peak grows; soil4 bimodal90/1500nm. Figure10.
+Evidence locator: 1.pdf PDF page295; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 296 | D1-P023
+Soil3/4 differential trends and generalisation for>200nm entrapped loss. Figure11.
+Evidence locator: 1.pdf PDF page296; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 297 | D1-P023
+Free trends differ by soil; SEM viewpoint not constant, limiting orientation comparisons. Figure12.
+Evidence locator: 1.pdf PDF page297; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 298 | D1-P023
+Figure13 soil1/2 SEM; qualitative void reduction and orientation. Original images not inspected.
+Evidence locator: 1.pdf PDF page298; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 299 | D1-P023
+Figure14 soil3/4 and soil1 quartz/connector description. Interpretation remains qualitative.
+Evidence locator: 1.pdf PDF page299; turn8search4. Original visual/equation verification pending.
+
+PDF PAGE 300 | D1-P023
+Soil2 regular aggregates; soil3 honeycomb connectors→dense aligned matrix; soil4 bentonite bridges. Article continues page301.
+Evidence locator: 1.pdf PDF page300; turn8search4. Original visual/equation verification pending.
+
+CROSS-STUDY SYNTHESIS — REVIEWER ANALYSIS
+1. Stress path and OCR can yield different fabric/volumetric responses near a common target state; actual endpoints and initial e must be retained, not assumed identical.
+2. SEM pore roundness b/a, equivalent circular area diameter, MIP entrance radius and CT crack geometry are different observables. Do not pool them as one pore-size measure.
+3. pH-controlled initial fabric changes compressibility; convergence under loading does not establish exact identical topology or chemistry.
+4. The free/entrapped-to-intra/inter-aggregate mapping is explicitly qualified by the discussion and expanded fabric study. Two intrusions alone do not uniquely identify pore topology.
+5. Secondary compression is not confined to the smallest pore family in the tested soils. Fine-porosity invariance from a primary-loading dataset cannot be applied universally to creep.
+6. Post-unloading/freeze-dried SEM/MIP and wet sealed CT are different preservation histories. Cross-scale crack propagation remains an inferred mechanism rather than time-resolved proof.
+7. No direct BET/N2 programme is established in this block. Methylene-blue SSA and citations to nitrogen-sorption validation are not BET measurements. Direct permeability is not established in the selected methods; transport interpretations remain distinct.
+
+QUALITY AND PROVENANCE REGISTER
+D1-P016: pressure/unit and freeze-drying signs; mechanical versus MIP e; repeated stress labels; mineral threshold specific to programme.
+D1-P017: nominal versus actual endpoints; unknown CT voxel/beam settings; closed-crack detection limitation; conflicting propagation wording; post-test imaging.
+D1-P018: inferred sedimentation IEP; initial w/chemistry differ; post-unloading images; complete-destruction versus residual bimodality wording; FIB-SEM future work.
+D1-P019: missing instrument settings; drying signs; similar coefficients to isotropic article; threshold nuance35 versus65%.
+D1-P020: competing interpretations preserved; reused Canadian data; OCR-corrupted dimensions; discussion not new experiment.
+D1-P021: excluded jammed specimen; rebound and MIP sensitivity; no direct SEM programme; Gs discrepancy with expanded article.
+D1-P022: printed regression scaling unresolved; secondary time/primary definitions; overlap with earlier materials.
+D1-P023: open record; SEM viewpoint inconsistency; nominal mixture versus measured mineral fractions; unit/Gs discrepancies; overlap with technical note.
+
+COMPLETION LEDGER
+Pages201–300:100 individual text/caption entries. Eight article records, including one continuation, one discussion/reply and one open boundary record. No skipped physical page number. Original figures not inspected; damaged equations not reconstructed; curves not digitised. Block status TEXT-REVIEWED, not fully visually verified. Next scheduled block: Document1 pages301–400, continuing D1-P023.

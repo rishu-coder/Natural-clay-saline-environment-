@@ -1,0 +1,80 @@
+Overall finding
+
+The central message across 1 and 2 is that soil behaviour depends on how pores, aggregates and bonds are organised, not simply on total porosity or void ratio. Compression, drying and shearing can change pore populations and orientation in different ways, even where bulk volume changes are small.
+
+This is a thematic synthesis of the available evidence, not a completed quantitative meta-analysis. The earlier block reviews still contain unresolved figures, equations and duplicate-version checks.
+
+1. Compression primarily changes larger pores, but fine pores are not universally invariant
+
+Sensitive-clay studies describe compression as progressive collapse of larger pores followed by smaller ones. The illitic-clay evidence similarly shows that inter-aggregate porosity accounts for much of the deformation, accompanied by pore flattening and preferential orientation normal to loading.
+
+However, nitrogen adsorption detects reductions in intra-aggregate interparticle pore volume and specific surface area. Complementary scattering measurements found no obvious change in interlayer spacing up to the tested loading limit of 4 MPa. Thus, inter-aggregate pores, intra-aggregate interparticle pores and interlayer spaces must be treated separately.
+
+Review implication: Avoid the blanket statement that “micropores remain unchanged during consolidation.”
+
+2. Fabric and bonding explain different aspects of natural-clay behaviour
+
+Natural and remoulded clays can have substantially different compression responses because of both particle arrangement and bonding. Sensitive-clay research supports interpreting deformation through a fragile porous matrix, rather than treating individual clay particles as the only relevant structural units.
+
+Review implication: Separate:
+
+Fabric: arrangement, aggregation and orientation.
+Pore structure: size distribution and geometry.
+Bonding: interactions that help preserve the structure.
+
+Do not use a pore-size distribution alone as proof of bond strength.
+
+3. Stress history and loading path control pore shape and cracking
+
+In saturated remoulded kaolin, normally consolidated specimens contracted, whereas overconsolidated specimens could contract or dilate depending on the stress path. Dilative specimens exhibited more open pores and branched mesocracks detected by X-ray micro-CT.
+
+The same study showed that inherited orientation from one-dimensional consolidation was not completely erased by subsequent isotropic loading at the lower tested stress.
+
+Review implication: Record OCR, maximum previous stress, drainage condition, stress path and observation plane alongside every microstructural measurement.
+
+4. Compaction and suction affect different pore scales
+
+For compacted kaolin, increasing dry unit weight increased air-entry suction. At higher suctions, retention curves expressed as gravimetric water content became less sensitive to initial density.
+
+Compacted Boom-clay experiments distinguish:
+
+Larger, inter-aggregate pores associated with mechanically sensitive water storage.
+Smaller, intra-aggregate pores containing relatively immobile water.
+
+Review implication: Keep gravimetric water content, volumetric water content and degree of saturation separate. They can show different apparent density effects.
+
+5. Drying can redistribute pores without substantial overall shrinkage
+
+The saline-loess study found pronounced pore-distribution changes despite only slight reductions in global void ratio. Salt-free and sodium-sulfate specimens followed a bimodal → trimodal → bimodal sequence, whereas sodium-chloride specimens retained a bimodal distribution.
+
+Drying protocol also affected spatial uniformity: continuous exposure produced stronger surface gradients and salt accumulation than intermittent drying with equilibration.
+
+Review implication: Equal final water content does not establish equal microstructure. Drying history and sampling depth matter.
+
+6. Pore-fluid chemistry is an active structural variable
+
+Saline wetting experiments on compacted expansive clay showed reduced swelling and increased aggregation with increasing imposed osmotic effects; one concentrated calcium-chloride condition produced net compression rather than swelling.
+
+The pH-controlled kaolin study produced open, flocculated fabric under acidic conditions and denser, dispersed fabric under alkaline conditions. The initially flocculated material was more compressible, with the two fabrics progressively approaching one another under loading.
+
+Review implication: Mineralogy alone is insufficient. Include pH, salt concentration, exchangeable ions and wetting-fluid composition.
+
+7. Permeability depends on connected, fluid-filled pathways
+
+Boom-clay experiments linked relative permeability to interconnected, water-filled pores and distinguished mobile from quasi-immobile water. The authors explicitly found that pore-volume considerations alone were insufficient: connectivity and tortuosity corrections were needed.
+
+Review implication: Lower porosity does not, by itself, quantify the change in hydraulic conductivity.
+
+8. The techniques are complementary, not interchangeable
+Technique	Evidence to retainSEM / FE-SEM	Local particle arrangement, pore shape and orientation; preserve preparation and image-processing details.
+MIP	Accessible entrance-pore distribution, not a direct pore-body distribution.
+N₂ adsorption / BET	Accessible fine-pore behaviour and specific surface area; distinguish adsorption-derived results from MIP.
+X-ray CT	Three-dimensional resolvable cracks and voids; absence of detected cracks does not prove their absence.
+
+These distinctions are demonstrated by the microscopy, intrusion, adsorption and CT studies reviewed in the compilations.
+
+Recommended central argument for your paper
+
+My suggested synthesis: Organise the review around soil state → pore-scale mechanism → engineering response → measurement confidence, rather than around instruments alone.
+
+The strongest research opportunity is to explain when pore size, shape, orientation, connectivity and bonding provide information beyond conventional void ratio, while explicitly accounting for mineralogy, hydraulic history and preparation artefacts.
